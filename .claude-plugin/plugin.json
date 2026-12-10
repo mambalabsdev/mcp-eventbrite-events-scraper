@@ -1,0 +1,48 @@
+{
+  "name": "mamba-eventbrite-events-scraper",
+  "displayName": "Eventbrite Events Scraper",
+  "version": "1.0.3",
+  "description": "MCP server for Eventbrite Events Scraper. Eventbrite events, organizers, and ticket prices by location, keyword, or URL. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/eventbrite-events-scraper",
+  "repository": "https://github.com/mambalabsdev/mcp-eventbrite-events-scraper",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "eventbrite",
+    "eventbrite-scraper",
+    "events",
+    "event-data",
+    "organizers",
+    "ticket-prices"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/eventbrite-events-scraper",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-eventbrite-events-scraper/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-eventbrite-events-scraper": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-eventbrite-events-scraper@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
