@@ -20,6 +20,8 @@ An MCP server for the Mamba Labs Eventbrite Events Scraper actor on Apify. Searc
 
 Give a location and keywords, or Eventbrite event URLs. You get one flat row per event with dates, venue, category, organizer, and the ticket price range shown on the event page.
 
+New on 2026-12-11: every row also carries `days_to_event` and `starts_on_weekend`.
+
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
 ## Quick start
