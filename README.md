@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Eventbrite Events Scraper actor on Apify. Search Eventbrite events by location and keyword, with organizer and ticket prices.
 
+![Eventbrite Events Scraper output sample](docs/screenshots/eventbrite-events-scraper.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
